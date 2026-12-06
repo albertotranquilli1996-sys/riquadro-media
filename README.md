@@ -1,2 +1,3 @@
 # riquadro-media
-Video pubblici di @riquadro.studio (Reel gia destinati a Instagram)
+
+Video pubblici di @riquadro.studio, gia destinati a Instagram. Servono a Metricool per programmare i Reel.
